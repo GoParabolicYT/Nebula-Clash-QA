@@ -18,10 +18,10 @@ Windows 10 or 11 (64-bit). If Windows says **"Windows protected your PC"**, clic
 
 ## Play together online
 
-Main menu → **ONLINE DUEL**. One player **hosts**, the others **join** with the host's key (`NC-XXXXX-XXXXX`).
+Main menu → **ONLINE PLAY**. One player **hosts**, the others **join** with the host's key (`NC-XXXXX-XXXXX`).
 Up to 10 players and bots.
 
-- **Host:** press HOST, send your friends the **INTERNET KEY** (or the **SAME-NETWORK KEY** for people on your
+- **Host:** pick **Custom Battle** or **Tournament**, press HOST, send your friends the **INTERNET KEY** (or the **SAME-NETWORK KEY** for people on your
   Wi-Fi), set the rules, and press START MATCH when everyone is READY. If Windows asks about network
   access, click **Allow access**.
 - **Join:** paste the key, press JOIN, pick your empire colour (and team), and press READY.
@@ -32,6 +32,16 @@ Up to 10 players and bots.
 **Custom Battle:** free-for-all or teams, up to 10 rounds. Before each round there's a store with random
 upgrade offers (paid rerolls), ships to buy, and credits to save. Every fleet then fights in one battle, and you earn points for your place.
 The champion takes the podium at the end.
+
+**Tournament:** every player and bot goes into one bracket (bots fill it to 4, 8 or 16), with a store before each
+stage and best-of-1 or best-of-3 matches.
+
+## Your commander profile
+
+Click the card in the top-left of the main menu. Everything you do earns **Commander Score**, which raises your
+rank from Cadet to Nebula Legend. Online matches also move your **rating** (Bronze → Nebula tier). Other players
+see your rank and rating in the lobby. Saves are protected: each is checked on load and keeps 3 backups, so a
+damaged save is restored from the last good copy automatically.
 
 ## Report bugs
 
@@ -44,5 +54,5 @@ low frame rate (with your PC specs), and anything confusing or boring.
 
 ## Updates
 
-New test builds appear under Releases. Download the newest one and install over the old version; your saves
-are kept.
+New test builds appear under Releases. Download the newest one and install over the old version. Your saves,
+score and profile carry over.
