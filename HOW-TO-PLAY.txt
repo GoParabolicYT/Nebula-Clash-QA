@@ -21,7 +21,7 @@ PLAY TOGETHER ONLINE  (Main menu -> ONLINE PLAY)
 ------------------------------------------------
 One person HOSTS, everyone else JOINS. Up to 10 players and bots.
 
-  Host:  pick the mode (CUSTOM BATTLE or TOURNAMENT) and press HOST. You get two keys that look
+  Host:  pick the mode (CUSTOM BATTLE, TOURNAMENT or CRUISER DEFENSE) and press HOST. You get two keys that look
          like NC-XXXXX-XXXXX:
            - INTERNET KEY: send this to friends anywhere
            - SAME-NETWORK KEY: for friends on your own Wi-Fi
@@ -53,10 +53,24 @@ HOW AN ONLINE TOURNAMENT WORKS
   a store. Matches are best of 1 or best of 3 (host's choice). Knocked-out players watch the rest.
 
 
+CRUISER DEFENSE  (Main menu -> CRUISER DEFENSE, or online: ONLINE PLAY -> CRUISER DEFENSE)
+---------------------------------------------------------------------------------------
+  Up to 6 allied fleets (you, bots, or friends online) hold the middle of the map against 50 waves.
+  Pick a flagship: BATTLECRUISER (big guns), STRIKE CARRIER (lots of strike craft) or COMMAND DESTROYER
+  (starts with two frigate escorts). Every wave is stronger than the last, with random enemy traits
+  shown on the wave banner. Every tenth wave brings a boss; wave 50 brings every empire at once.
+  After each wave, pick 1 of 5 upgrade cards (rarer cards as the waves climb): escorts (frigates,
+  destroyers, the rare cruiser - lost escorts stay lost), hangar bays, flagship cores and refits.
+  Trade stations come by every few waves with a bigger shop for credits.
+  TEAM SYNERGY: every colour gives the team a small buff, and every pair of colours forms its own bond.
+  The lobby lists them all, so plan your colours together.
+  A flagship that falls is rebuilt after the wave; the run is lost only if every flagship is down at once.
+  Single player saves after every wave (CONTINUE in the Cruiser Defense screen).
+
 YOUR COMMANDER PROFILE  (top-left of the main menu)
 ---------------------------------------------------
   Everything you do earns COMMANDER SCORE: battles, tournaments, voyages, Nebula Conquest wins,
-  achievements and online results. Score raises your rank (Cadet up to Nebula Legend).
+  Cruiser Defense waves, achievements and online results. Score raises your rank (Cadet up to Nebula Legend).
   Online matches also move your RATING (Bronze, Silver, Gold, Platinum, Nebula). Other players see
   your rank and rating in the lobby.
   Click the card to rename your commander, see the score breakdown, your online history, and
@@ -81,5 +95,6 @@ Things worth reporting: crashes, freezes, anything that looks wrong, connection 
 you used the internet or same-network key), low frame rate (with your PC's specs), and anything
 confusing or unfun.
 
-Other modes to try: Campaign ("A Harbor for Tomorrow"), Tournament, All Out War, Nebula Conquest.
+Other modes to try: Campaign ("A Harbor for Tomorrow"), Tournament, All Out War, Nebula Conquest,
+Cruiser Defense.
 F11 toggles fullscreen.

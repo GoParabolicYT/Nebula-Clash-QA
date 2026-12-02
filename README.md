@@ -21,7 +21,7 @@ Windows 10 or 11 (64-bit). If Windows says **"Windows protected your PC"**, clic
 Main menu → **ONLINE PLAY**. One player **hosts**, the others **join** with the host's key (`NC-XXXXX-XXXXX`).
 Up to 10 players and bots.
 
-- **Host:** pick **Custom Battle** or **Tournament**, press HOST, send your friends the **INTERNET KEY** (or the **SAME-NETWORK KEY** for people on your
+- **Host:** pick **Custom Battle**, **Tournament** or **Cruiser Defense**, press HOST, send your friends the **INTERNET KEY** (or the **SAME-NETWORK KEY** for people on your
   Wi-Fi), set the rules, and press START MATCH when everyone is READY. If Windows asks about network
   access, click **Allow access**.
 - **Join:** paste the key, press JOIN, pick your empire colour (and team), and press READY.
@@ -35,6 +35,14 @@ The champion takes the podium at the end.
 
 **Tournament:** every player and bot goes into one bracket (bots fill it to 4, 8 or 16), with a store before each
 stage and best-of-1 or best-of-3 matches.
+
+## Cruiser Defense
+
+Up to 6 allied fleets (bots, or friends online) hold the line against 50 waves. Pick a flagship (Battlecruiser,
+Strike Carrier or Command Destroyer) and a colour. Waves grow in size, ship class and random traits, with a boss
+every tenth wave. After every wave each ally picks 1 of 5 upgrade cards (escorts, hangar bays, flagship cores,
+refits), with rarer cards later on, and trade stations open a bigger shop now and then. Every colour adds a team
+buff and every pair of colours a named bond, all shown in the lobby. Single player saves after every wave.
 
 ## Your commander profile
 
