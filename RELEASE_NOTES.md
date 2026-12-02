@@ -1,4 +1,4 @@
-## Nebula Clash QA build qa-2026.12.5
+## Nebula Clash QA build qa-2026.12.6
 
 **Download one:**
 - `NebulaClash-QA-Setup.exe`: installer (recommended). No admin rights needed; adds shortcuts.
@@ -9,16 +9,28 @@ Installing over an older build keeps your saves, score and profile.
 You don't need Godot installed: the game is a single program with everything built in.
 
 **What's new in this build**
-- **Cleaner music:** all 28 songs were re-rendered without the harsh, staticky grind in the high end.
-  The guitars, synths and hi-hats are smoother, and each song plays at the same volume as before.
-- **Rewritten story text:** campaign briefings, empire intros, Harbor voyage scenes, events, endings and codex
-  entries are rewritten in plainer language.
-- **Plainer names:** several empires have new names, including the Blue Republic, Green Federation,
-  White Alliance, Rose Cartel, Gold Consortium, Merchant Union, Silver Company, Shadow Corps, Toll Guild,
-  Spore Swarm, Midnight League, Crimson Clans, Iron Legion and the Prism Fleet (the rainbow boss).
-  Some characters, places, pilot names and callsigns were renamed too.
-- **Cruiser Defense:** team bonds now use plain colour names, for example "Red–Blue Spearhead".
-- **New loading screen:** the game now starts on a Nebula Clash splash screen instead of the Godot logo.
+- **Fleet deployment:** before every Tournament and Campaign fight, you place your fleet on your half of
+  the map. Drag ships, box-select groups, or pick a formation (Line, Wedge, Flanks, Escort). The enemy
+  starts in a random formation on its own half and is shown while you plan. Press BEGIN BATTLE or Enter.
+- **Campaign events:** some campaign fights now take a turn: an ambush from behind, a pincer from both
+  flanks, enemy reinforcements, an old minefield, or a supply drop. Each empire also has friendly colours
+  whose patrols sometimes jump in to help (more often when the enemy brings a partner empire).
+- **Campaign map:** you can now pan all the way to the end of the voyage in Acts III and IV. Coalition
+  patrols that fall behind now chase you down, and they spread out instead of piling up on one stop.
+- **Warships vs strike craft:** frigates and larger take 35% less from strike craft and drone lasers and
+  20% less from their missiles. Bomber bombs and missiles still hit warships at full strength, but do 20%
+  less to strike craft. Warship point defence, CIWS and flak now hurt strike craft much more,
+  especially their shields.
+- **Warship range and speed:** warships reach 15% further when shooting at other warships, and all
+  warships are 8% faster.
+- **Carrier squads:** lost carrier craft relaunch after 50 seconds instead of 60, and now have full
+  hull, shields and damage.
+- **Sound:** replaced the ringing bell, "ping" and "ting" sounds in combat (shield hits, hull hits,
+  big guns, abilities and point defence) with cleaner, punchier ones.
+- **Shield hits:** the flash when a shot hits a shield now fades out in a smooth circle. Before, it
+  could be cut off by a hard straight edge.
+- **Cruiser Defense:** enemy waves were retuned so the defense stays a challenge now that warships
+  shrug off more strike craft fire.
 
 **Cruiser Defense** (added in qa-2026.12.4: main menu, or ONLINE PLAY → CRUISER DEFENSE)
 - 1 to 6 allied fleets (you, bots, or friends online) hold the line against **50 waves**.

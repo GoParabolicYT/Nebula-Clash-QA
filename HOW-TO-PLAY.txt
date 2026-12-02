@@ -97,4 +97,14 @@ confusing or unfun.
 
 Other modes to try: Campaign ("A Harbor for Tomorrow"), Tournament, All Out War, Nebula Conquest,
 Cruiser Defense.
+
+DEPLOYMENT (Tournament and Campaign fights)
+  Before each fight the battle waits while you place your fleet on your half of the map. The enemy has
+  already taken a random formation on the other half and is shown.
+  - Drag a ship to move it. Drag on empty space to box-select a group, then drag the group.
+  - Formation buttons: LINE, WEDGE, FLANKS, ESCORT, or RESET to go back to the starting layout.
+  - Click a warship to see its gun range.
+  - BEGIN BATTLE (or Enter) starts the fight.
+  Campaign fights sometimes take a turn: an ambush from behind, a pincer from both flanks, enemy
+  reinforcements, an old minefield, a supply drop, or a friendly empire's patrol jumping in to help.
 F11 toggles fullscreen.
