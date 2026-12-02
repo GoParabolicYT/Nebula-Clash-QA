@@ -1,0 +1,63 @@
+NEBULA CLASH  -  friends & family QA build
+=========================================
+
+Thanks for testing! This is a private preview, so things will break. Please tell me when they do.
+
+
+INSTALL
+-------
+Either one works:
+
+  A) Installer: run "NebulaClash-QA-Setup.exe" and click Install. No admin rights needed.
+     It adds Desktop and Start-menu shortcuts. Uninstall any time from Windows "Apps".
+
+  B) Portable: unzip "NebulaClash-QA-Portable.zip" anywhere and double-click "Nebula Clash.exe".
+
+"Windows protected your PC": the game isn't signed yet (that comes with the Steam release).
+Click "More info", then "Run anyway".
+
+
+PLAY TOGETHER ONLINE  (Main menu -> ONLINE DUEL)
+------------------------------------------------
+One person HOSTS, everyone else JOINS. Up to 10 players and bots.
+
+  Host:  press HOST. You get two keys that look like NC-XXXXX-XXXXX:
+           - INTERNET KEY: send this to friends anywhere
+           - SAME-NETWORK KEY: for friends on your own Wi-Fi
+         Pick the rules (free-for-all or teams, rounds, bots, bot skill, starting fleet),
+         and press START MATCH when everyone is READY.
+         If Windows asks whether "Nebula Clash" may use the network, click "Allow access".
+
+  Join:  type or paste the host's key, press JOIN, pick your empire colour (and team), press READY.
+
+  Everyone needs the SAME download. The build number is on the main menu.
+
+If your friends can't connect with the internet key:
+  the host's router didn't open the game's port by itself. The host can forward
+  UDP port 24680 to their PC in the router settings, or everyone can play on the same network.
+  (The Steam release will connect through Steam instead, with no router setup.)
+
+
+HOW A CUSTOM BATTLE WORKS
+-------------------------
+  Rounds: each round starts with a STORE. You get credits and five random upgrade offers for your
+  empire. REROLL for new offers (it costs more each time you use it in a round), buy extra ships, or
+  save credits for later. Press READY FOR BATTLE when you're done.
+  Then every fleet fights in one big battle. Placing higher earns points and credits.
+  After the last round the champion takes the podium.
+
+
+REPORTING BUGS
+--------------
+  Press F12 at the moment something goes wrong. The game saves a screenshot, its log and some
+  system details to:
+      Documents\Nebula Clash QA Reports\<date and time>
+  and opens that folder. Write a line in report.txt about what happened, zip the folder and send it to me.
+  Crashes: the game's log is also at  %APPDATA%\Godot\app_userdata\Nebula Clash\logs
+
+Things worth reporting: crashes, freezes, anything that looks wrong, connection trouble (say whether
+you used the internet or same-network key), low frame rate (with your PC's specs), and anything
+confusing or unfun.
+
+Other modes to try: Campaign ("A Harbor for Tomorrow"), Tournament, All Out War, Galactic Conquest.
+F11 toggles fullscreen.
