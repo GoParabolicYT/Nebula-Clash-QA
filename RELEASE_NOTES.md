@@ -1,4 +1,4 @@
-## Nebula Clash QA build qa-2026.12.6
+## Nebula Clash QA build qa-2026.12.7
 
 **Download one:**
 - `NebulaClash-QA-Setup.exe`: installer (recommended). No admin rights needed; adds shortcuts.
@@ -9,6 +9,15 @@ Installing over an older build keeps your saves, score and profile.
 You don't need Godot installed: the game is a single program with everything built in.
 
 **What's new in this build**
+- **Long-session memory fix:** every finished battle stayed in memory for the rest of the session, and so
+  did the menu backdrop battles and the cutscenes. Over hours of campaign that kept piling up, which is the
+  likely cause of crashes after long sessions. Finished battles are now fully cleared, so memory use stays
+  flat no matter how long you play.
+- **Automatic crash reports:** if the game ever closes on its own, the next launch saves a crash report to
+  `Documents\Nebula Clash QA Reports\<date>_crash` (the game's log plus the last screen and memory use it
+  recorded). Please send that folder with a line about what you were doing.
+
+**Also new since qa-2026.12.5** (from qa-2026.12.6)
 - **Fleet deployment:** before every Tournament and Campaign fight, you place your fleet on your half of
   the map. Drag ships, box-select groups, or pick a formation (Line, Wedge, Flanks, Escort). The enemy
   starts in a random formation on its own half and is shown while you plan. Press BEGIN BATTLE or Enter.

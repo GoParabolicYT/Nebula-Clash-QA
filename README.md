@@ -57,6 +57,10 @@ Press **F12** at the moment something goes wrong. The game saves a screenshot, i
 `Documents\Nebula Clash QA Reports\<date>` and opens that folder. Add a line to `report.txt` about what
 happened, zip the folder, and send it over.
 
+If the game ever closes on its own (a crash), it saves a crash report automatically the next time you start
+it, in `Documents\Nebula Clash QA Reports\<date>_crash`. Send that folder too, with a line about what you were
+doing.
+
 Worth reporting: crashes, freezes, anything that looks wrong, connection problems (say which key you used),
 low frame rate (with your PC specs), and anything confusing or boring.
 

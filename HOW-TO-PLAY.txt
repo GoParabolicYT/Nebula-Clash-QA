@@ -89,7 +89,9 @@ REPORTING BUGS
   system details to:
       Documents\Nebula Clash QA Reports\<date and time>
   and opens that folder. Write a line in report.txt about what happened, zip the folder and send it to me.
-  Crashes: the game's log is also at  %APPDATA%\Godot\app_userdata\Nebula Clash\logs
+  Crashes: if the game ever closes on its own, the next time you start it a crash report is saved
+  automatically to  Documents\Nebula Clash QA Reports\<date and time>_crash  (a message says so).
+  Add a line about what you were doing and send that folder too.
 
 Things worth reporting: crashes, freezes, anything that looks wrong, connection trouble (say whether
 you used the internet or same-network key), low frame rate (with your PC's specs), and anything
