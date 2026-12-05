@@ -5,10 +5,15 @@
 - `NebulaClash-QA-Portable.zip`: unzip and play.
 
 If Windows says "Windows protected your PC", click **More info → Run anyway**.
-Installing over an older build keeps your saves, score and profile.
+Updating: close the game, then run the new installer. It replaces your old version in the same place
+(never a second copy), clears the old version's compiled graphics, and keeps your saves, score and profile.
+Portable zip: unzip it over your old "Nebula Clash" folder and choose Replace.
 You don't need Godot installed: the game is a single program with everything built in.
 
 **What's new in this build**
+- **Clean updates:** the installer now always updates the existing install in place (it skips the folder
+  choice when the game is already installed), asks you to close the game if it is still running, removes
+  leftovers from older builds and clears the old version's compiled shaders, so updates never pile up.
 - **En-route events:** about a third of the jumps between planets now bring something on the way: a call
   for help, a fresh wreck, a scout on your tail, a solar flare, a sold-out deal and more (30 events, each at
   most once a voyage). Every choice shows what it gives and costs before you pick (green good, red bad;

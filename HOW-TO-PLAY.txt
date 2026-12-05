@@ -13,6 +13,11 @@ Either one works:
 
   B) Portable: unzip "NebulaClash-QA-Portable.zip" anywhere and double-click "Nebula Clash.exe".
 
+UPDATING to a new build: close the game first. The installer replaces the old version in the same place
+(no second copy, and it clears the old version's compiled graphics). Your saves, score and settings stay.
+With the portable zip, unzip it over your old "Nebula Clash" folder and choose "Replace", or delete the old
+folder first. Don't keep both an installed and a portable copy unless you want two.
+
 "Windows protected your PC": the game isn't signed yet (that comes with the Steam release).
 Click "More info", then "Run anyway".
 
