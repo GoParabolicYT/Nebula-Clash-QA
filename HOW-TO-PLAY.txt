@@ -109,4 +109,11 @@ DEPLOYMENT (Tournament and Campaign fights)
   - BEGIN BATTLE (or Enter) starts the fight.
   Campaign fights sometimes take a turn: an ambush from behind, a pincer from both flanks, enemy
   reinforcements, an old minefield, a supply drop, or a friendly empire's patrol jumping in to help.
+CAMPAIGN ROUTE MAP
+  - Every stop with a fight shows a threat rating (five diamonds), judged against your fleet as it is now.
+  - Hover a stop to see its threat, the enemy it holds, what it gives, the jump's supply cost and the
+    chance that something happens on the way.
+  - About a third of jumps bring an en-route event: a choice where every option shows what it costs or
+    gives (green good, red bad; gambles show their odds). Some choices carry into your next fight, and
+    the deploy panel lists them under CARRIED INTO THIS FIGHT.
 F11 toggles fullscreen.
