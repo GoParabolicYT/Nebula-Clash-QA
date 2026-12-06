@@ -121,4 +121,47 @@ CAMPAIGN ROUTE MAP
   - About a third of jumps bring an en-route event: a choice where every option shows what it costs or
     gives (green good, red bad; gambles show their odds). Some choices carry into your next fight, and
     the deploy panel lists them under CARRIED INTO THIS FIGHT.
+NEW TO THE GAME?  (Main menu -> TRAINING)
+  A short guided battle: deployment, what beats what, the camera, and the four commander orders, one at a
+  time (the button it wants glows gold). It never touches your saves. WHAT BEATS WHAT on the main menu (and
+  in the pause menu and on the deployment screen) shows the counter loop:
+    fighters beat bombers, bombers beat warships, warships beat fighters.
+
+COMMANDER ORDERS  (every single-player battle; buttons bottom-right)
+  Q  FOCUS FIRE  press, then click an enemy ship: your whole fleet goes for it (12 s, +10% damage on it)
+  W  REGROUP     strike craft fall back to your warships; shields recharge 3x as fast (7 s)
+  E  SCRAMBLE    carriers relaunch every lost craft now (no carrier: afterburners, +35% speed)
+  R  OVERCHARGE  warships get 30% shields back and hit 25% harder (8 s)
+  Each has a cooldown (the button fills back up). Enemy commanders give orders too: watch the kill feed.
+  Keys can be changed in Settings -> Controls.
+
+AFTER EVERY BATTLE
+  The after-action report: your most valuable pilot, damage by type (dealt vs taken), kills and losses by
+  class, and one tip read from what actually killed your ships. In the campaign it's the BATTLE REPORT
+  button on the debrief.
+
+CAMPAIGN EXTRAS
+  - PILOT TRAITS: at levels 3, 6 and 9 a pilot earns a trait (pick 1 of 3): Ace, Shield Wingman, Survivor,
+    Hotshot; bombers get Bomber Specialist, Deflector, Evasive. Shown as chips on the wing cards.
+  - MEMORIAL WALL: every pilot and ship lost on any voyage, with their traits and kills (campaign screen).
+  - REFITS AND DOCTRINES: finishing voyages (win or lose) unlocks carrier refits (Bastion, Swiftwing,
+    Arsenal), doctrines (Strike, Screen, Interceptor) and two new event chains. Pick them in Voyage Orders.
+  - HEAT LADDER: directives add heat; your best win's heat and the next reward are shown in Voyage Orders.
+  - WEEKLY VOYAGE: the same chart for everyone each week, with a set empire and two directives. Your best
+    score each week is kept.
+
+SETTINGS (five tabs)
+  Graphics, Audio (the battle music now builds with the fight), Gameplay (cinematic moments, deployment),
+  Controls (rebind keys; controller options) and Accessibility (colour-blind filter, ring/diamond team
+  markers, battle HUD size 80-140%, reduce flashes).
+
+CONTROLLER / STEAM DECK
+  Left stick moves the pointer, A clicks (hold to drag), B is back, X right-click, Y pause, LT/RT zoom,
+  right stick scrolls. In battle the D-pad gives the four orders and LB/RB change speed. Prompts show at
+  the top while you use a controller.
+
+DEMO MODE (for testing the Steam demo)
+  "Play Demo Mode.bat" starts the game as the Steam Next Fest demo: the campaign stops at the end of Act I
+  and the full-game modes are marked. It uses your normal saves.
+
 F11 toggles fullscreen.
