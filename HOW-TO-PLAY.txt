@@ -163,15 +163,26 @@ CAMPAIGN EXTRAS
 SETTINGS (five tabs)
   Graphics (quality, vignette on/off, frame-rate cap 30/60/120/144 or unlimited, V-Sync, shake strength),
   Audio (the battle music builds with the fight), Gameplay (cinematic moments, deployment, edge arrows),
-  Controls (rebind keys; controller options and rumble strength) and Accessibility (colour-blind filter,
+  Controls (rebind keys; remap controller buttons and the D-pad orders) and Accessibility (colour-blind filter,
   ring/diamond team markers, battle HUD size 80-140%, reduce flashes, shake strength).
   On a Steam Deck or laptop, a 30 or 60 fps cap saves battery and heat; battles play out the same.
 
-CONTROLLER / STEAM DECK
-  Left stick moves the pointer, A clicks (hold to drag), B is back, X right-click, Y pause, LT/RT zoom,
-  right stick scrolls. In battle the D-pad gives the four orders and LB/RB change speed. Prompts show at
-  the top while you use a controller. The controller rumbles on big blasts, flagship moments, hits on your
-  flagship and orders (Settings -> Controls: Rumble on/off and strength).
+XBOX CONTROLLER (Series X|S or Xbox One; also Steam Deck)
+  The whole game plays on a controller. Plug it in or connect it at any time; moving the mouse switches back.
+  Menus: the D-pad or left stick moves a glowing highlight between buttons, cards, sliders and map stops.
+    A select, B back, LB/RB switch tabs, right stick scrolls. Sliders move with left/right; drop-down
+    lists open with A. Text boxes (callsigns, join keys) open an on-screen keyboard: A types, X deletes,
+    Y space, Menu done, B cancel. Story pages: A turns the page, B skips.
+  Battle: D-pad = the four orders (up Focus Fire, left Regroup, down Scramble, right Overcharge),
+    Y pause, Menu the pause menu, X use an item, LB/RB speed, right stick moves the camera, LT/RT zoom,
+    View or right-stick click = auto camera. Focus Fire: the D-pad hops between enemy ships, A fires,
+    B cancels. The left stick moves a pointer if you want to pick anything by hand.
+  Deployment, the Conquest map and the route chart: the left stick moves a pointer (A click, hold A to
+    drag ships), the D-pad jumps between buttons and worlds, the right stick pans, LT/RT zoom.
+  If the controller disconnects mid-battle, the battle pauses until it's back.
+  Settings -> Controls -> CONTROLLER: remap every button (taking a used button swaps the two), choose
+    which order sits on each D-pad direction, stick dead zone, pointer speed, camera pan speed, invert
+    camera, rumble on/off and strength, button prompts on/off, and RESET CONTROLLER TO DEFAULTS.
 
 DEMO MODE (for testing the Steam demo)
   "Play Demo Mode.bat" starts the game as the Steam Next Fest demo: the campaign stops at the end of Act I

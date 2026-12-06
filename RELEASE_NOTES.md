@@ -1,4 +1,4 @@
-## Nebula Clash QA build qa-2026.12.10
+## Nebula Clash QA build qa-2026.12.11
 
 **Download one:**
 - `NebulaClash-QA-Setup.exe`: installer (recommended). No admin rights needed; adds shortcuts.
@@ -10,7 +10,28 @@ Updating: close the game, then run the new installer. It replaces your old versi
 Portable zip: unzip it over your old "Nebula Clash" folder and choose Replace.
 You don't need Godot installed: the game is a single program with everything built in.
 
-**What's new in this build**
+**What's new in this build: full Xbox controller support**
+Built for Xbox Series X|S and Xbox One controllers (Steam Deck works too). The whole game plays on a
+controller, and moving the mouse switches straight back.
+- **Menus:** the D-pad or left stick moves a glowing highlight between buttons, cards, sliders and route
+  stops. **A** select, **B** back, **LB / RB** switch tabs, right stick scrolls. It only ever lands on
+  things you can actually press, never on anything hidden behind a pop-up.
+- **Sliders and lists:** sliders move with left / right; drop-down lists open with A and scroll with the
+  D-pad.
+- **On-screen keyboard** for callsigns, names and join keys: A types, X deletes, Y space, Menu done.
+- **Story pages:** A turns the page, B skips.
+- **Battle:** D-pad = the four orders, **Y** pause, **Menu** pause menu, **X** use an item, **LB / RB**
+  speed, right stick moves the camera, **LT / RT** zoom, **View** auto camera. **Focus Fire:** the D-pad
+  hops between enemy ships, A fires, B cancels.
+- **Deployment, the Conquest map and the route chart:** left stick pointer (hold A to drag ships), the
+  D-pad jumps between buttons, worlds and stops, the right stick pans.
+- **Pull the controller mid-battle** and the battle pauses with a message until it's back.
+- **Xbox button prompts** along the top change with each screen and follow your button mapping.
+- **Customise it** in Settings → Controls → CONTROLLER: remap every button (taking a used one swaps the
+  two), choose which order sits on each D-pad direction, stick dead zone, pointer speed, camera pan
+  speed, invert camera, rumble on/off and strength, prompts on/off, and a one-press reset.
+
+**Also new since qa-2026.12.9** (from qa-2026.12.10)
 - **Photo mode:** press **F4** in a single-player battle (or PHOTO MODE in the pause menu). The battle
   freezes and the HUD hides. Move with WASD, the arrow keys, a mouse drag or the right stick, and zoom
   with the wheel. **F** changes the filter (Natural, Vivid, Noir, Cinematic), **L** adds letterbox bars,
@@ -73,27 +94,6 @@ You don't need Godot installed: the game is a single program with everything bui
 - **Steam groundwork:** achievements, cloud saves and a Next Fest demo are ready on the game side and stay
   off until the Steam version. To try the demo, use the Start-menu shortcut "Nebula Clash (Steam demo
   mode)" or `Play Demo Mode.bat`.
-
-**Also new since qa-2026.12.7** (from qa-2026.12.8)
-- **Clean updates:** the installer now always updates the existing install in place (it skips the folder
-  choice when the game is already installed), asks you to close the game if it is still running, removes
-  leftovers from older builds and clears the old version's compiled shaders, so updates never pile up.
-- **En-route events:** about a third of the jumps between planets now bring something on the way: a call
-  for help, a fresh wreck, a scout on your tail, a solar flare, a sold-out deal and more (30 events, each at
-  most once a voyage). Every choice shows what it gives and costs before you pick (green good, red bad;
-  gambles show their odds). Some choices carry into your next fight: fewer or more enemy ships, a damage
-  boost or penalty for your wing, no surprises, or a guaranteed ambush. A few come back later depending on
-  what you chose.
-- **Fleets in motion on the route map:** a jump now spools up with a flash, burns down the lane with
-  engine flames, streaks and a wake behind every ship, and flares on arrival. Coalition patrols visibly fly
-  their lanes toward you instead of teleporting, and the ones close by sweep their sensors your way.
-- **A richer route map:** drifting gas clouds tinted by act, glowing planet atmospheres, twinkling stars
-  and shooting stars, a pulse along the route you've flown, tumbling rocks at asteroid fields and
-  crackling ion storms.
-- **More information before you jump:** a five-diamond threat rating on every stop with a fight, judged
-  against your fleet as it is now. Hover a stop for its threat, the enemy, what it gives, the supply cost
-  and the chance of an en-route event. The jump panel adds a threat line, the en-route chance and where
-  the lanes lead next.
 
 **Cruiser Defense** (added in qa-2026.12.4: main menu, or ONLINE PLAY → CRUISER DEFENSE)
 - 1 to 6 allied fleets (you, bots, or friends online) hold the line against **50 waves**.
