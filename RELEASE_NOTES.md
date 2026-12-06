@@ -11,7 +11,7 @@ Portable zip: unzip it over your old "Nebula Clash" folder and choose Replace.
 You don't need Godot installed: the game is a single program with everything built in.
 
 **What's new in this build**
-- **Commander orders:** four orders in every single-player battle, on buttons bottom-right (or Q W E R):
+- **Commander orders:** four orders in every single-player battle, on a column of buttons at the left edge (or Q W E R):
   **Focus Fire** (click an enemy ship: the whole fleet goes for it), **Regroup** (strike craft fall back and
   recharge shields 3x as fast), **Scramble** (carriers relaunch lost craft now, or afterburners) and
   **Overcharge** (warships get shields back and hit 25% harder). Each has a cooldown. Enemy commanders

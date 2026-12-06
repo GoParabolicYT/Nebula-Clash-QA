@@ -127,7 +127,7 @@ NEW TO THE GAME?  (Main menu -> TRAINING)
   in the pause menu and on the deployment screen) shows the counter loop:
     fighters beat bombers, bombers beat warships, warships beat fighters.
 
-COMMANDER ORDERS  (every single-player battle; buttons bottom-right)
+COMMANDER ORDERS  (every single-player battle; a column of buttons at the left edge)
   Q  FOCUS FIRE  press, then click an enemy ship: your whole fleet goes for it (12 s, +10% damage on it)
   W  REGROUP     strike craft fall back to your warships; shields recharge 3x as fast (7 s)
   E  SCRAMBLE    carriers relaunch every lost craft now (no carrier: afterburners, +35% speed)
