@@ -132,7 +132,17 @@ COMMANDER ORDERS  (every single-player battle; a column of buttons at the left e
   W  REGROUP     strike craft fall back to your warships; shields recharge 3x as fast (7 s)
   E  SCRAMBLE    carriers relaunch every lost craft now (no carrier: afterburners, +35% speed)
   R  OVERCHARGE  warships get 30% shields back and hit 25% harder (8 s)
-  Each has a cooldown (the button fills back up). Enemy commanders give orders too: watch the kill feed.
+  Each has a cooldown (the button fills back up). Press an order in its last 1.5 seconds of cooldown and it
+  shows QUEUED, then fires the moment it's ready (press again to cancel). Enemy commanders give orders too:
+  watch the kill feed.
+  When your flagship or your Focus Fire target is off screen, an arrow at the screen edge points to it.
+  Click the arrow to look.
+
+PHOTO MODE  (F4 in a single-player battle, or PHOTO MODE in the pause menu)
+  The battle freezes and the HUD hides. Move with WASD, the arrow keys, a mouse drag or the right stick;
+  zoom with the wheel. F changes the filter (Natural, Vivid, Noir, Cinematic), L adds letterbox bars,
+  V a vignette, H hides the panel. Enter or Space takes the picture; it's saved to Pictures\Nebula Clash.
+  Esc or F4 goes back to the battle.
   Keys can be changed in Settings -> Controls.
 
 AFTER EVERY BATTLE
@@ -151,14 +161,17 @@ CAMPAIGN EXTRAS
     score each week is kept.
 
 SETTINGS (five tabs)
-  Graphics, Audio (the battle music now builds with the fight), Gameplay (cinematic moments, deployment),
-  Controls (rebind keys; controller options) and Accessibility (colour-blind filter, ring/diamond team
-  markers, battle HUD size 80-140%, reduce flashes).
+  Graphics (quality, vignette on/off, frame-rate cap 30/60/120/144 or unlimited, V-Sync, shake strength),
+  Audio (the battle music builds with the fight), Gameplay (cinematic moments, deployment, edge arrows),
+  Controls (rebind keys; controller options and rumble strength) and Accessibility (colour-blind filter,
+  ring/diamond team markers, battle HUD size 80-140%, reduce flashes, shake strength).
+  On a Steam Deck or laptop, a 30 or 60 fps cap saves battery and heat; battles play out the same.
 
 CONTROLLER / STEAM DECK
   Left stick moves the pointer, A clicks (hold to drag), B is back, X right-click, Y pause, LT/RT zoom,
   right stick scrolls. In battle the D-pad gives the four orders and LB/RB change speed. Prompts show at
-  the top while you use a controller.
+  the top while you use a controller. The controller rumbles on big blasts, flagship moments, hits on your
+  flagship and orders (Settings -> Controls: Rumble on/off and strength).
 
 DEMO MODE (for testing the Steam demo)
   "Play Demo Mode.bat" starts the game as the Steam Next Fest demo: the campaign stops at the end of Act I

@@ -1,4 +1,4 @@
-## Nebula Clash QA build qa-2026.12.9
+## Nebula Clash QA build qa-2026.12.10
 
 **Download one:**
 - `NebulaClash-QA-Setup.exe`: installer (recommended). No admin rights needed; adds shortcuts.
@@ -11,6 +11,32 @@ Portable zip: unzip it over your old "Nebula Clash" folder and choose Replace.
 You don't need Godot installed: the game is a single program with everything built in.
 
 **What's new in this build**
+- **Photo mode:** press **F4** in a single-player battle (or PHOTO MODE in the pause menu). The battle
+  freezes and the HUD hides. Move with WASD, the arrow keys, a mouse drag or the right stick, and zoom
+  with the wheel. **F** changes the filter (Natural, Vivid, Noir, Cinematic), **L** adds letterbox bars,
+  **V** a vignette, **H** hides the panel, and **Enter** takes the picture. Pictures save to
+  `Pictures\Nebula Clash`.
+- **Queued orders:** press an order in its last 1.5 seconds of cooldown and it shows **QUEUED**, then
+  fires the moment it's ready. Press it again to cancel. Focus Fire queues on the ship under your mouse.
+- **Off-screen arrows:** when your flagship or your Focus Fire target is off screen, an arrow at the
+  screen edge points to it. Click the arrow to look. (Settings → Gameplay → Edge arrows.)
+- **Smoother screen shake:** big blasts now sway and roll the camera smoothly instead of jittering, and
+  small hits barely move it. New **Shake strength** slider (0–150%) in Graphics and Accessibility.
+  Shake no longer has any effect on how a battle plays out.
+- **Controller rumble:** blasts near the camera, flagship moments, hits on your flagship and orders buzz
+  the controller (only once you've used one this session). Settings → Controls: Rumble on/off and strength.
+- **Frame-rate cap and V-Sync:** Settings → Graphics: Unlimited, 30 (battery saver), 60, 120 or 144 fps,
+  plus V-Sync. Good for a Steam Deck or laptop; battles play out the same at any frame rate.
+- **Vignette switch:** the darkened screen edges now have their own switch in Settings → Graphics
+  (on by default, same look as before).
+- **No first-time effect stutter:** every visual effect is prepared behind the launch splash, so the first
+  black hole, photo filter or colour-blind filter no longer causes a hitch in the middle of a battle.
+- **Fix:** turning off **Chromatic aberration** now really removes the colour fringing on big hits.
+- **Behind the scenes:** a build can't be packaged unless every script compiles, old saves still load and
+  battles still play out exactly as before. The speed tests now report the slowest frames, not just the
+  average.
+
+**Also new since qa-2026.12.8** (from qa-2026.12.9)
 - **Commander orders:** four orders in every single-player battle, on a column of buttons at the left edge (or Q W E R):
   **Focus Fire** (click an enemy ship: the whole fleet goes for it), **Regroup** (strike craft fall back and
   recharge shields 3x as fast), **Scramble** (carriers relaunch lost craft now, or afterburners) and
@@ -68,37 +94,6 @@ You don't need Godot installed: the game is a single program with everything bui
   against your fleet as it is now. Hover a stop for its threat, the enemy, what it gives, the supply cost
   and the chance of an en-route event. The jump panel adds a threat line, the en-route chance and where
   the lanes lead next.
-
-**Also new since qa-2026.12.5** (from qa-2026.12.7 and qa-2026.12.6)
-- **Long-session memory fix:** every finished battle stayed in memory for the rest of the session, and so
-  did the menu backdrop battles and the cutscenes. Over hours of campaign that kept piling up, which is the
-  likely cause of crashes after long sessions. Finished battles are now fully cleared, so memory use stays
-  flat no matter how long you play.
-- **Automatic crash reports:** if the game ever closes on its own, the next launch saves a crash report to
-  `Documents\Nebula Clash QA Reports\<date>_crash` (the game's log plus the last screen and memory use it
-  recorded). Please send that folder with a line about what you were doing.
-- **Fleet deployment:** before every Tournament and Campaign fight, you place your fleet on your half of
-  the map. Drag ships, box-select groups, or pick a formation (Line, Wedge, Flanks, Escort). The enemy
-  starts in a random formation on its own half and is shown while you plan. Press BEGIN BATTLE or Enter.
-- **Campaign events:** some campaign fights now take a turn: an ambush from behind, a pincer from both
-  flanks, enemy reinforcements, an old minefield, or a supply drop. Each empire also has friendly colours
-  whose patrols sometimes jump in to help (more often when the enemy brings a partner empire).
-- **Campaign map:** you can now pan all the way to the end of the voyage in Acts III and IV. Coalition
-  patrols that fall behind now chase you down, and they spread out instead of piling up on one stop.
-- **Warships vs strike craft:** frigates and larger take 35% less from strike craft and drone lasers and
-  20% less from their missiles. Bomber bombs and missiles still hit warships at full strength, but do 20%
-  less to strike craft. Warship point defence, CIWS and flak now hurt strike craft much more,
-  especially their shields.
-- **Warship range and speed:** warships reach 15% further when shooting at other warships, and all
-  warships are 8% faster.
-- **Carrier squads:** lost carrier craft relaunch after 50 seconds instead of 60, and now have full
-  hull, shields and damage.
-- **Sound:** replaced the ringing bell, "ping" and "ting" sounds in combat (shield hits, hull hits,
-  big guns, abilities and point defence) with cleaner, punchier ones.
-- **Shield hits:** the flash when a shot hits a shield now fades out in a smooth circle. Before, it
-  could be cut off by a hard straight edge.
-- **Cruiser Defense:** enemy waves were retuned so the defense stays a challenge now that warships
-  shrug off more strike craft fire.
 
 **Cruiser Defense** (added in qa-2026.12.4: main menu, or ONLINE PLAY → CRUISER DEFENSE)
 - 1 to 6 allied fleets (you, bots, or friends online) hold the line against **50 waves**.
