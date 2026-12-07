@@ -1,7 +1,7 @@
 # Nebula Clash – Privacy Policy
 
 **Effective date:** December 6, 2026
-**Developer:** Dominic Vaughn ("we", "us")
+**Developer:** Prospera Restoration LLC ("we", "us")
 
 This policy explains what information the game **Nebula Clash** handles on Windows PC and Xbox.
 
