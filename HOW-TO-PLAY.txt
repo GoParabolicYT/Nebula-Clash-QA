@@ -184,6 +184,10 @@ XBOX CONTROLLER (Series X|S or Xbox One; also Steam Deck)
     which order sits on each D-pad direction, stick dead zone, pointer speed, camera pan speed, invert
     camera, rumble on/off and strength, button prompts on/off, and RESET CONTROLLER TO DEFAULTS.
 
+ACHIEVEMENTS (100)
+  Main menu -> ACHIEVEMENTS shows all 100, sorted by mode, with progress bars for the counting ones.
+  Secret ones stay hidden until you earn them. Earn every other one for Nebula Clash Master.
+
 DEMO MODE (for testing the Steam demo)
   "Play Demo Mode.bat" starts the game as the Steam Next Fest demo: the campaign stops at the end of Act I
   and the full-game modes are marked. It uses your normal saves.

@@ -1,4 +1,4 @@
-## Nebula Clash QA build qa-2026.12.11
+## Nebula Clash QA build qa-2026.12.12
 
 **Download one:**
 - `NebulaClash-QA-Setup.exe`: installer (recommended). No admin rights needed; adds shortcuts.
@@ -10,7 +10,25 @@ Updating: close the game, then run the new installer. It replaces your old versi
 Portable zip: unzip it over your old "Nebula Clash" folder and choose Replace.
 You don't need Godot installed: the game is a single program with everything built in.
 
-**What's new in this build: full Xbox controller support**
+**What's new in this build: 100 achievements, ready for Xbox**
+- **19 new achievements** (100 in all), covering what's been added since the last set:
+  - **Commander orders:** give all four in one battle (*Full Command*), kill a warship you marked with
+    Focus Fire (*Marked for Death*), have a queued order fire (*Ready on the Line*).
+  - **Big moments:** destroy an enemy flagship (*Decapitation*), win after "THE TIDE TURNS" (*The Tide
+    Turns*), win 5 in a row (*Unbroken*), win as the Prism Fleet (*Prism Commander*).
+  - **Campaign:** a pilot's first trait (*Battle Scars*), one pilot with three traits (*Decorated*),
+    launch with a carrier refit (*Refitted*) or a doctrine (*By the Book*), win a Weekly Voyage (*Weekly
+    Orders*), answer 20 en-route events (*Long Haul*), finish as 3 different empires (*Many Flags*), see
+    all 8 endings (*Every Shore*), visit the Memorial Wall (*Lest We Forget*).
+  - **Also:** finish Training (*Graduate*), take a Photo Mode picture (*Say Cheese*), reach wave 40 in
+    Cruiser Defense (*Iron Wall*).
+- **Xbox ready:** every achievement has its Xbox number and Gamerscore, worth exactly **1000** in all.
+  Progress achievements (like "destroy 1,000 craft") show a progress bar, and anything earned offline is
+  sent again later. The Xbox side switches on once the Xbox build exists. Steam works the same way.
+- **New medal art** for the 19 new achievements, plus the 1920×1080 images and the sheet Xbox needs.
+- Your existing achievements and stats carry over untouched.
+
+**Also new since qa-2026.12.10** (from qa-2026.12.11): **full Xbox controller support**
 Built for Xbox Series X|S and Xbox One controllers (Steam Deck works too). The whole game plays on a
 controller, and moving the mouse switches straight back.
 - **Menus:** the D-pad or left stick moves a glowing highlight between buttons, cards, sliders and route
@@ -56,44 +74,6 @@ controller, and moving the mouse switches straight back.
 - **Behind the scenes:** a build can't be packaged unless every script compiles, old saves still load and
   battles still play out exactly as before. The speed tests now report the slowest frames, not just the
   average.
-
-**Also new since qa-2026.12.8** (from qa-2026.12.9)
-- **Commander orders:** four orders in every single-player battle, on a column of buttons at the left edge (or Q W E R):
-  **Focus Fire** (click an enemy ship: the whole fleet goes for it), **Regroup** (strike craft fall back and
-  recharge shields 3x as fast), **Scramble** (carriers relaunch lost craft now, or afterburners) and
-  **Overcharge** (warships get shields back and hit 25% harder). Each has a cooldown. Enemy commanders
-  give orders too, with a warning in the kill feed. Online battles are unchanged.
-- **After-action report** after every battle: your most valuable pilot, damage by type (dealt vs taken),
-  kills and losses by ship class, and one tip based on what actually killed your ships. In the campaign
-  it's the new BATTLE REPORT button on the debrief.
-- **Training:** a short guided first battle (main menu → TRAINING). It walks through deployment, what beats
-  what, the camera and each order, and the button it wants glows gold. It never touches your saves.
-  New players are offered it once.
-- **What Beats What:** an animated chart of the counter loop (fighters beat bombers, bombers beat
-  warships, warships beat fighters), drawn with your own ships. On the main menu, the pause menu and the
-  deployment screen.
-- **Bigger moments:** a warship kill gets a slow-motion kill-cam (no longer stacking into a slideshow), and
-  frigates get a quick camera jolt. A **flagship** going down gets the full cinematic: letterbox bars,
-  "ENEMY FLAGSHIP DOWN" or "FLAGSHIP LOST" and longer slow motion. Battle music now builds as the fight
-  heats up, and a comeback shows "THE TIDE TURNS".
-- **Pilot traits:** at levels 3, 6 and 9 a campaign pilot earns a trait (pick 1 of 3). Fighters can get
-  Ace, Shield Wingman, Survivor or Hotshot; bombers can get Bomber Specialist, Deflector or Evasive. Shown
-  as chips on the wing cards. Pilots in older saves get the traits their level has already earned.
-- **Memorial Wall:** every pilot and ship lost on any voyage, with their traits, kills and where they fell
-  (campaign screen → MEMORIAL, or from the board on the route map).
-- **Campaign unlocks, win or lose:** carrier refits (Bastion: armour; Swiftwing: a bigger wing; Arsenal:
-  faster guns), doctrines (Strike, Screen, Interceptor) and two new event chains (The Salvagers, The Lost
-  Squadron). Pick them in Voyage Orders; locked ones say how to earn them. A **Heat Ladder** line shows
-  your best win and the next reward.
-- **Weekly Voyage:** one chart for everyone each week, with a set empire and two directives. Your best
-  score each week is kept. Launching a new voyage over one in progress now asks first.
-- **Settings** now has five tabs. New: **key rebinding** (battle and Conquest map), **controller and
-  Steam Deck play** (left stick pointer, A click, B back, D-pad orders in battle, prompts on screen),
-  a **colour-blind filter** (three types), ring/diamond **team markers**, **battle HUD size** (80-140%,
-  120% on small screens), **reduce flashes**, and switches for the cinematic moments and the music build.
-- **Steam groundwork:** achievements, cloud saves and a Next Fest demo are ready on the game side and stay
-  off until the Steam version. To try the demo, use the Start-menu shortcut "Nebula Clash (Steam demo
-  mode)" or `Play Demo Mode.bat`.
 
 **Cruiser Defense** (added in qa-2026.12.4: main menu, or ONLINE PLAY → CRUISER DEFENSE)
 - 1 to 6 allied fleets (you, bots, or friends online) hold the line against **50 waves**.
