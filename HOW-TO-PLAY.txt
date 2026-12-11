@@ -22,26 +22,10 @@ folder first. Don't keep both an installed and a portable copy unless you want t
 Click "More info", then "Run anyway".
 
 
-PLAY TOGETHER ONLINE  (Main menu -> ONLINE PLAY)
-------------------------------------------------
-One person HOSTS, everyone else JOINS. Up to 10 players and bots.
-
-  Host:  pick the mode (CUSTOM BATTLE, TOURNAMENT or CRUISER DEFENSE) and press HOST. You get two keys that look
-         like NC-XXXXX-XXXXX:
-           - INTERNET KEY: send this to friends anywhere
-           - SAME-NETWORK KEY: for friends on your own Wi-Fi
-         Pick the rules (free-for-all or teams, rounds or bracket size, bots, bot skill,
-         starting fleet), and press START MATCH when everyone is READY.
-         If Windows asks whether "Nebula Clash" may use the network, click "Allow access".
-
-  Join:  type or paste the host's key, press JOIN, pick your empire colour (and team), press READY.
-
-  Everyone needs the SAME download. The build number is on the main menu.
-
-If your friends can't connect with the internet key:
-  the host's router didn't open the game's port by itself. The host can forward
-  UDP port 24680 to their PC in the router settings, or everyone can play on the same network.
-  (The Steam release will connect through Steam instead, with no router setup.)
+ONLINE PLAY
+-----------
+  Online multiplayer is switched off in this build while the game launches on PC and Xbox.
+  It is coming back in a later update. Everything below plays with bots.
 
 
 HOW A CUSTOM BATTLE WORKS
@@ -52,15 +36,9 @@ HOW A CUSTOM BATTLE WORKS
   Then every fleet fights in one big battle. Placing higher earns points and credits.
   After the last round the champion takes the podium.
 
-HOW AN ONLINE TOURNAMENT WORKS
-------------------------------
-  Every player and bot goes into one bracket (bots fill it to 4, 8 or 16). Before each stage there's
-  a store. Matches are best of 1 or best of 3 (host's choice). Knocked-out players watch the rest.
-
-
-CRUISER DEFENSE  (Main menu -> CRUISER DEFENSE, or online: ONLINE PLAY -> CRUISER DEFENSE)
----------------------------------------------------------------------------------------
-  Up to 6 allied fleets (you, bots, or friends online) hold the middle of the map against 50 waves.
+CRUISER DEFENSE  (Main menu -> CRUISER DEFENSE)
+-----------------------------------------------
+  Up to 6 allied fleets (you and up to 5 bots) hold the middle of the map against 50 waves.
   Pick a flagship: BATTLECRUISER (big guns), STRIKE CARRIER (lots of strike craft) or COMMAND DESTROYER
   (starts with two frigate escorts). Every wave is stronger than the last, with random enemy traits
   shown on the wave banner. Every tenth wave brings a boss; wave 50 brings every empire at once.
@@ -68,17 +46,15 @@ CRUISER DEFENSE  (Main menu -> CRUISER DEFENSE, or online: ONLINE PLAY -> CRUISE
   destroyers, the rare cruiser - lost escorts stay lost), hangar bays, flagship cores and refits.
   Trade stations come by every few waves with a bigger shop for credits.
   TEAM SYNERGY: every colour gives the team a small buff, and every pair of colours forms its own bond.
-  The lobby lists them all, so plan your colours together.
+  The setup screen lists them all, so plan your colours together.
   A flagship that falls is rebuilt after the wave; the run is lost only if every flagship is down at once.
   Single player saves after every wave (CONTINUE in the Cruiser Defense screen).
 
 YOUR COMMANDER PROFILE  (top-left of the main menu)
 ---------------------------------------------------
   Everything you do earns COMMANDER SCORE: battles, tournaments, voyages, Nebula Conquest wins,
-  Cruiser Defense waves, achievements and online results. Score raises your rank (Cadet up to Nebula Legend).
-  Online matches also move your RATING (Bronze, Silver, Gold, Platinum, Nebula). Other players see
-  your rank and rating in the lobby.
-  Click the card to rename your commander, see the score breakdown, your online history, and
+  Cruiser Defense waves and achievements. Score raises your rank (Cadet up to Nebula Legend).
+  Click the card to rename your commander, see the score breakdown and
   SAVE PROTECTION.
 
 SAVES
@@ -161,7 +137,9 @@ CAMPAIGN EXTRAS
     score each week is kept.
 
 SETTINGS (five tabs)
-  Graphics (quality, vignette on/off, frame-rate cap 30/60/120/144 or unlimited, V-Sync, shake strength),
+  Graphics (quality, vignette on/off, frame-rate cap 30/60/120/144 or unlimited, V-Sync, shake strength,
+  CONSOLE PREVIEW: play with an Xbox Series X, Series S or Xbox One's frame-rate limits, resolution and
+  effects to see how the console versions will look; F7 steps through resolutions in the 120 FPS modes),
   Audio (the battle music builds with the fight), Gameplay (cinematic moments, deployment, edge arrows),
   Controls (rebind keys; remap controller buttons and the D-pad orders) and Accessibility (colour-blind filter,
   ring/diamond team markers, battle HUD size 80-140%, reduce flashes, shake strength).
@@ -171,7 +149,7 @@ XBOX CONTROLLER (Series X|S or Xbox One; also Steam Deck)
   The whole game plays on a controller. Plug it in or connect it at any time; moving the mouse switches back.
   Menus: the D-pad or left stick moves a glowing highlight between buttons, cards, sliders and map stops.
     A select, B back, LB/RB switch tabs, right stick scrolls. Sliders move with left/right; drop-down
-    lists open with A. Text boxes (callsigns, join keys) open an on-screen keyboard: A types, X deletes,
+    lists open with A. Text boxes (callsigns, names) open an on-screen keyboard: A types, X deletes,
     Y space, Menu done, B cancel. Story pages: A turns the page, B skips.
   Battle: D-pad = the four orders (up Focus Fire, left Regroup, down Scramble, right Overcharge),
     Y pause, Menu the pause menu, X use an item, LB/RB speed, right stick moves the camera, LT/RT zoom,
